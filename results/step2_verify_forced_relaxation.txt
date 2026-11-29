@@ -1,0 +1,71 @@
+.\controllers\baseline_qp_3d.py:128: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.OSQP)
+.\controllers\adaptive_qp_3d.py:291: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.OSQP)
+======================================================================
+  Verification: New forced_relaxation Scenario
+======================================================================
+
+  Scenario: 14 obstacles
+  Start: [0. 0. 0.], Goal: [8. 0. 0.]
+
+  Geometric verification:
+    obs[0]: pos=[3.5  0.96 0.  ], r=0.75, safe_r=1.00
+    obs[1]: pos=[ 3.5  -0.96  0.  ], r=0.75, safe_r=1.00
+    obs[2]: pos=[3.5 4.4 0. ], r=1.50, safe_r=1.75
+    obs[3]: pos=[ 3.5 -4.4  0. ], r=1.50, safe_r=1.75
+    obs[4]: pos=[1.5 0.  0.9], r=0.55, safe_r=0.80
+    obs[5]: pos=[2.5 0.  0.9], r=0.55, safe_r=0.80
+    obs[6]: pos=[3.5 0.  0.9], r=0.55, safe_r=0.80
+    obs[7]: pos=[4.5 0.  0.9], r=0.55, safe_r=0.80
+    obs[8]: pos=[5.5 0.  0.9], r=0.55, safe_r=0.80
+    obs[9]: pos=[ 1.5  0.  -0.9], r=0.55, safe_r=0.80
+    obs[10]: pos=[ 2.5  0.  -0.9], r=0.55, safe_r=0.80
+    obs[11]: pos=[ 3.5  0.  -0.9], r=0.55, safe_r=0.80
+    obs[12]: pos=[ 4.5  0.  -0.9], r=0.55, safe_r=0.80
+    obs[13]: pos=[ 5.5  0.  -0.9], r=0.55, safe_r=0.80
+    Gate obs y=+0.96: h at centerline = -0.0400 (INFEASIBLE)
+    Gate obs y=-0.96: h at centerline = -0.0400 (INFEASIBLE)
+    Gate obs y=+4.40: h at centerline = 2.6500 (feasible)
+    Gate obs y=-4.40: h at centerline = 2.6500 (feasible)
+
+  Running BaselineQP...
+    BaselineQP: goal=False, steps=800, coll=0, path_eff=2.3778, path_len=3.36m, mean|y|_gate=0.0000, max|z|=0.1380, worst_h=-0.0000
+
+  Running FullMethod...
+    FullMethod: goal=True, steps=580, coll=0, path_eff=0.9448, path_len=8.47m, mean|y|_gate=0.0009, max|z|=0.1362, worst_h=-0.0599
+
+  ==================================================
+  CHECKS
+  ==================================================
+
+  [1] Path efficiency gap (FM - BL): -1.4330
+      WARN: Gap <= 0.01, check if meaningful
+
+  [2] Mean |y| near gate (x in [3.2, 3.8]):
+      BaselineQP:  0.0000
+      FullMethod:  0.0009
+      Ratio (BL/FM): 0.00x
+      WARN: No clear detour difference
+
+  [3] Theorem 1 (h >= -epsilon = -0.1):
+      BaselineQP worst h: -0.0000
+      FullMethod worst h: -0.0599
+      BaselineQP: PASS (worst h=-0.0000, margin=+0.1000)
+      FullMethod: PASS (worst h=-0.0599, margin=+0.0401)
+
+  [4] Ceiling (max|pz| <= 0.45):
+      BaselineQP: max|z|=0.1380 PASS
+      FullMethod: max|z|=0.1362 PASS
+
+  [5] Goal reached:
+      BaselineQP: False (FAIL)
+      FullMethod: True (PASS)
+
+  [6] h margin (worst h should be -0.03 to -0.07, margin >= 0.03):
+      BaselineQP: worst h=-0.0000, margin=+0.1000 PASS
+      FullMethod: worst h=-0.0599, margin=+0.0401 PASS
+
+  ==================================================
+  SOME CHECKS FAILED  review before pipeline
+  ==================================================

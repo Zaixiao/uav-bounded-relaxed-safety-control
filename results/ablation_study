@@ -1,0 +1,1218 @@
+{
+  "results": {
+    "Ours (Full)": {
+      "min_obs_distance": {
+        "mean": 0.2708114235697415,
+        "std": 0.0018200294980053357
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.2938049661466713,
+        "std": 0.003879053998311184
+      },
+      "path_length": {
+        "mean": 7.827392385144199,
+        "std": 0.1127351342835262
+      },
+      "path_efficiency": {
+        "mean": 0.8766981225938564,
+        "std": 0.008940277427437526
+      },
+      "convergence_steps": {
+        "mean": 151.6,
+        "std": 1.51657508881031
+      },
+      "control_energy": {
+        "mean": 8.920586626071131,
+        "std": 0.49721284475696265
+      },
+      "control_jerk": {
+        "mean": 0.07092543963216871,
+        "std": 0.0028701605530832806
+      },
+      "velocity_oscillation": {
+        "mean": 0.43010226363135134,
+        "std": 0.006932647268908363
+      },
+      "heading_variance": {
+        "mean": 0.007114540758689095,
+        "std": 0.007302871367959838
+      },
+      "avg_solve_time": {
+        "mean": 0.00434484218747336,
+        "std": 5.603676464010441e-05
+      },
+      "max_solve_time": {
+        "mean": 0.012733840942382812,
+        "std": 0.010114914288572379
+      },
+      "avg_conflict": {
+        "mean": 0.516691416636223,
+        "std": 0.003958110012856522
+      },
+      "peak_conflict": {
+        "mean": 1.0736155781909882,
+        "std": 0.010734190791150929
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.1712615562547201,
+        "std": 0.0014163608423614236
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.40577716257194557,
+        "std": 0.003925501869005949
+      },
+      "qp_active_constraints": {
+        "mean": 0.7769967424153224,
+        "std": 0.0072829063811786655
+      },
+      "qp_near_infeasible": {
+        "mean": 0.4828500056563306,
+        "std": 0.005400921498210559
+      }
+    },
+    "NoConflictAware": {
+      "min_obs_distance": {
+        "mean": 0.261254189065259,
+        "std": 0.001810277784267684
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.29190129949137794,
+        "std": 0.0012522828542321182
+      },
+      "path_length": {
+        "mean": 7.817101503009138,
+        "std": 0.1112149488499421
+      },
+      "path_efficiency": {
+        "mean": 0.8779579032008502,
+        "std": 0.008960940563595423
+      },
+      "convergence_steps": {
+        "mean": 151.0,
+        "std": 1.224744871391589
+      },
+      "control_energy": {
+        "mean": 8.905117024468897,
+        "std": 0.48745004927376034
+      },
+      "control_jerk": {
+        "mean": 0.07114683383346095,
+        "std": 0.002890764224253646
+      },
+      "velocity_oscillation": {
+        "mean": 0.43143158446783403,
+        "std": 0.0049348571214090035
+      },
+      "heading_variance": {
+        "mean": 0.007156561871815165,
+        "std": 0.0073531209046984024
+      },
+      "avg_solve_time": {
+        "mean": 0.004303500958902477,
+        "std": 6.417907117442448e-05
+      },
+      "max_solve_time": {
+        "mean": 0.01276540756225586,
+        "std": 0.009109680554611864
+      },
+      "avg_conflict": {
+        "mean": 0.5157708813795485,
+        "std": 0.0038333868921899016
+      },
+      "peak_conflict": {
+        "mean": 1.074488399369995,
+        "std": 0.010721954151207531
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.3999999999999999,
+        "std": 3.925231146709438e-17
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.4047996982733791,
+        "std": 0.003991707997626064
+      },
+      "qp_active_constraints": {
+        "mean": 0.768155368308767,
+        "std": 0.011838983541691767
+      },
+      "qp_near_infeasible": {
+        "mean": 0.48079382475478444,
+        "std": 0.006364665539383184
+      }
+    },
+    "NoRelaxation": {
+      "min_obs_distance": {
+        "mean": 0.28497614561202006,
+        "std": 0.001705159002453635
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.29573145096492875,
+        "std": 0.0033233358134758585
+      },
+      "path_length": {
+        "mean": 7.846453593606657,
+        "std": 0.10876131132770281
+      },
+      "path_efficiency": {
+        "mean": 0.8744508248866186,
+        "std": 0.008971569035781874
+      },
+      "convergence_steps": {
+        "mean": 152.8,
+        "std": 1.0954451150103324
+      },
+      "control_energy": {
+        "mean": 8.955285560724286,
+        "std": 0.5094597356348363
+      },
+      "control_jerk": {
+        "mean": 0.07074162529002669,
+        "std": 0.0029646505380397214
+      },
+      "velocity_oscillation": {
+        "mean": 0.42891837529439425,
+        "std": 0.0050746927121426205
+      },
+      "heading_variance": {
+        "mean": 0.0070512321120257525,
+        "std": 0.007259577843974111
+      },
+      "avg_solve_time": {
+        "mean": 0.004317627041441134,
+        "std": 7.288558277666657e-05
+      },
+      "max_solve_time": {
+        "mean": 0.012871503829956055,
+        "std": 0.00953376565437123
+      },
+      "avg_conflict": {
+        "mean": 0.5184748028392822,
+        "std": 0.003999022090458183
+      },
+      "peak_conflict": {
+        "mean": 1.0718220909173597,
+        "std": 0.01073830065148165
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.40767788836673846,
+        "std": 0.004783860492680407
+      },
+      "qp_active_constraints": {
+        "mean": 0.7879094242553533,
+        "std": 0.01371063826348163
+      },
+      "qp_near_infeasible": {
+        "mean": 0.48559460709830793,
+        "std": 0.0054939359080036
+      }
+    },
+    "NoCirculation": {
+      "min_obs_distance": {
+        "mean": 0.2489978121660159,
+        "std": 0.0036792840898931018
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.007490995562501546,
+        "std": 0.009060677267816062
+      },
+      "barrier_violation_steps": {
+        "mean": 11.8,
+        "std": 12.597618822618822
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.2943446768709007,
+        "std": 0.002439873238987398
+      },
+      "path_length": {
+        "mean": 7.898379052833209,
+        "std": 0.18496082800631253
+      },
+      "path_efficiency": {
+        "mean": 0.8689935559998041,
+        "std": 0.006619933461143736
+      },
+      "convergence_steps": {
+        "mean": 183.4,
+        "std": 7.3006848993775915
+      },
+      "control_energy": {
+        "mean": 6.885387975740454,
+        "std": 0.3987480655955449
+      },
+      "control_jerk": {
+        "mean": 0.04527165726701289,
+        "std": 0.002526937391993508
+      },
+      "velocity_oscillation": {
+        "mean": 0.4723957964053726,
+        "std": 0.026635564843086372
+      },
+      "heading_variance": {
+        "mean": 0.005769636492297417,
+        "std": 0.006478290825378226
+      },
+      "avg_solve_time": {
+        "mean": 0.004301475227609624,
+        "std": 4.1711801437991974e-05
+      },
+      "max_solve_time": {
+        "mean": 0.011946630477905274,
+        "std": 0.008881046906938856
+      },
+      "avg_conflict": {
+        "mean": 0.6414113946101023,
+        "std": 0.020804424975226957
+      },
+      "peak_conflict": {
+        "mean": 1.1535031425534659,
+        "std": 0.011761292416626863
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.1909001196655042,
+        "std": 0.002925685208266745
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.5495083131514722,
+        "std": 0.025216743797011526
+      },
+      "qp_active_constraints": {
+        "mean": 0.6004022432887017,
+        "std": 0.04331124000476917
+      },
+      "qp_near_infeasible": {
+        "mean": 0.5687863460968883,
+        "std": 0.014764265612451645
+      }
+    },
+    "FixedRelaxation": {
+      "min_obs_distance": {
+        "mean": 0.273075755377155,
+        "std": 0.0017367472195019549
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.29484576959343245,
+        "std": 0.0032773763665768546
+      },
+      "path_length": {
+        "mean": 7.830411618113374,
+        "std": 0.10931829318248638
+      },
+      "path_efficiency": {
+        "mean": 0.8762453737456818,
+        "std": 0.0089733650609898
+      },
+      "convergence_steps": {
+        "mean": 151.8,
+        "std": 1.0954451150103324
+      },
+      "control_energy": {
+        "mean": 8.92901528325719,
+        "std": 0.49889862711576244
+      },
+      "control_jerk": {
+        "mean": 0.07100407644700135,
+        "std": 0.002997224530489372
+      },
+      "velocity_oscillation": {
+        "mean": 0.429522632783687,
+        "std": 0.0053395658129059415
+      },
+      "heading_variance": {
+        "mean": 0.007105223044135298,
+        "std": 0.007304759410012162
+      },
+      "avg_solve_time": {
+        "mean": 0.004304717186024642,
+        "std": 7.226226445670116e-05
+      },
+      "max_solve_time": {
+        "mean": 0.011699104309082031,
+        "std": 0.008959150831553693
+      },
+      "avg_conflict": {
+        "mean": 0.5173821012505686,
+        "std": 0.004330863048911618
+      },
+      "peak_conflict": {
+        "mean": 1.0731583712851784,
+        "std": 0.010729876583829007
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.19999999999999996,
+        "std": 2.7755575615628914e-17
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.4065140169586038,
+        "std": 0.004815499869795307
+      },
+      "qp_active_constraints": {
+        "mean": 0.7799239766081871,
+        "std": 0.013837633957407907
+      },
+      "qp_near_infeasible": {
+        "mean": 0.48220571035431725,
+        "std": 0.005535990687859983
+      }
+    },
+    "NoSmoothness": {
+      "min_obs_distance": {
+        "mean": 0.2708891500552576,
+        "std": 0.001792096718669477
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.2940082301691257,
+        "std": 0.004027497919167618
+      },
+      "path_length": {
+        "mean": 7.8253351540915705,
+        "std": 0.11176011338627835
+      },
+      "path_efficiency": {
+        "mean": 0.8770056386452298,
+        "std": 0.008933921123389008
+      },
+      "convergence_steps": {
+        "mean": 151.6,
+        "std": 1.51657508881031
+      },
+      "control_energy": {
+        "mean": 8.922496630767222,
+        "std": 0.494165660113226
+      },
+      "control_jerk": {
+        "mean": 0.07749712585233652,
+        "std": 0.0028882421500388577
+      },
+      "velocity_oscillation": {
+        "mean": 0.42818420134087265,
+        "std": 0.006857183092809208
+      },
+      "heading_variance": {
+        "mean": 0.0071982520904550675,
+        "std": 0.0071989690399113515
+      },
+      "avg_solve_time": {
+        "mean": 0.003622625786497062,
+        "std": 2.752025467315042e-05
+      },
+      "max_solve_time": {
+        "mean": 0.0045398235321044925,
+        "std": 0.00017638154273408348
+      },
+      "avg_conflict": {
+        "mean": 0.5159958753099533,
+        "std": 0.003906785682912252
+      },
+      "peak_conflict": {
+        "mean": 1.072730778810008,
+        "std": 0.01087195189087977
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.17115180410028655,
+        "std": 0.001416405468011511
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.40494058977643616,
+        "std": 0.0038407093299013466
+      },
+      "qp_active_constraints": {
+        "mean": 0.7783125318890066,
+        "std": 0.009005472364558462
+      },
+      "qp_near_infeasible": {
+        "mean": 0.4828500056563306,
+        "std": 0.005400921498210559
+      }
+    },
+    "HighRelaxation": {
+      "min_obs_distance": {
+        "mean": 0.25660495879606715,
+        "std": 0.0019487535467663103
+      },
+      "collision_count": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "barrier_violation_steps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "bound_satisfied": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "goal_reached": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "final_distance": {
+        "mean": 0.29618370941443894,
+        "std": 0.000932154820726376
+      },
+      "path_length": {
+        "mean": 7.805073621330221,
+        "std": 0.11178623419999868
+      },
+      "path_efficiency": {
+        "mean": 0.8788684351637807,
+        "std": 0.008942517843945319
+      },
+      "convergence_steps": {
+        "mean": 150.0,
+        "std": 1.224744871391589
+      },
+      "control_energy": {
+        "mean": 8.883071318800583,
+        "std": 0.48013135779107813
+      },
+      "control_jerk": {
+        "mean": 0.07119081705779627,
+        "std": 0.002917757812020445
+      },
+      "velocity_oscillation": {
+        "mean": 0.42931915477209925,
+        "std": 0.0051862742163157624
+      },
+      "heading_variance": {
+        "mean": 0.007206287871275699,
+        "std": 0.007401121345832016
+      },
+      "avg_solve_time": {
+        "mean": 0.004303381226951955,
+        "std": 7.845740308638721e-05
+      },
+      "max_solve_time": {
+        "mean": 0.011861801147460938,
+        "std": 0.008797833053340844
+      },
+      "avg_conflict": {
+        "mean": 0.5158592117822717,
+        "std": 0.0040583061036598275
+      },
+      "peak_conflict": {
+        "mean": 1.075399147185608,
+        "std": 0.010730872712815833
+      },
+      "high_conflict_frac": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_relaxation": {
+        "mean": 0.34192866395575006,
+        "std": 0.0029064485625068005
+      },
+      "avg_adaptive_penalty": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "constraint_violation_magnitude": {
+        "mean": 0.40486231253049115,
+        "std": 0.0039867001502363105
+      },
+      "qp_active_constraints": {
+        "mean": 0.7666361195632719,
+        "std": 0.010160154293819746
+      },
+      "qp_near_infeasible": {
+        "mean": 0.47865676272298796,
+        "std": 0.006938077000439982
+      }
+    }
+  },
+  "profiles": {
+    "Ours (Full)": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 2,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.8333333333333334,
+          "metrics": {
+            "Min Obstacle Distance": 0.5,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.5,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.5,
+            "Path Length": 0.5,
+            "Path Efficiency": 0.5,
+            "Convergence Steps": 0.5,
+            "Control Energy": 0.5
+          }
+        },
+        "Smoothness": {
+          "composite": 0.5,
+          "metrics": {
+            "Control Jerk": 0.5,
+            "Velocity Oscillation": 0.5
+          }
+        },
+        "Feasibility": {
+          "composite": 0.625,
+          "metrics": {
+            "Average Conflict Level": 0.5,
+            "Peak Conflict Level": 0.5,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.5,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.5,
+            "Active QP Constraints": 0.5,
+            "Near-Infeasibility Rate": 0.5
+          }
+        },
+        "Computation": {
+          "composite": 0.5,
+          "metrics": {
+            "Average QP Solve Time": 0.5,
+            "Max QP Solve Time": 0.5
+          }
+        }
+      }
+    },
+    "NoConflictAware": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 4,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.8274612304978847,
+          "metrics": {
+            "Min Obstacle Distance": 0.46476738298730824,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.5024975383384939,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.506521240953002,
+            "Path Length": 0.501316454487835,
+            "Path Efficiency": 0.5014369565830993,
+            "Convergence Steps": 0.5039734262867159,
+            "Control Energy": 0.5017371517203109
+          }
+        },
+        "Smoothness": {
+          "composite": 0.4969035503576039,
+          "metrics": {
+            "Control Jerk": 0.49688824743160026,
+            "Velocity Oscillation": 0.4969188532836076
+          }
+        },
+        "Feasibility": {
+          "composite": 0.5764180850894758,
+          "metrics": {
+            "Average Conflict Level": 0.5017847679661669,
+            "Peak Conflict Level": 0.49918768745050385,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.09217317976657964,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.502414667559599,
+            "Active QP Constraints": 0.5115078447589888,
+            "Near-Infeasibility Rate": 0.5042765332139674
+          }
+        },
+        "Computation": {
+          "composite": 0.5035662155655971,
+          "metrics": {
+            "Average QP Solve Time": 0.5096052360419795,
+            "Max QP Solve Time": 0.4975271950892147
+          }
+        }
+      }
+    },
+    "NoRelaxation": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 0,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.8420191303594806,
+          "metrics": {
+            "Min Obstacle Distance": 0.5521147821568836,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.49612768257014955,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.4934860637383579,
+            "Path Length": 0.4975707422145465,
+            "Path Efficiency": 0.4974366569738474,
+            "Convergence Steps": 0.49214724261628495,
+            "Control Energy": 0.4961253898778606
+          }
+        },
+        "Smoothness": {
+          "composite": 0.5026792551811152,
+          "metrics": {
+            "Control Jerk": 0.5025983667561693,
+            "Velocity Oscillation": 0.5027601436060612
+          }
+        },
+        "Feasibility": {
+          "composite": 0.6842591320311693,
+          "metrics": {
+            "Average Conflict Level": 0.49656037658803626,
+            "Peak Conflict Level": 0.5016733006282256,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 1.0,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.49533781261577686,
+            "Active QP Constraints": 0.48615336836067413,
+            "Near-Infeasibility Rate": 0.4943481980566421
+          }
+        },
+        "Computation": {
+          "composite": 0.49780469715584746,
+          "metrics": {
+            "Average QP Solve Time": 0.5063029307867716,
+            "Max QP Solve Time": 0.48930646352492335
+          }
+        }
+      }
+    },
+    "NoCirculation": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 5,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.49268707328144196,
+          "metrics": {
+            "Min Obstacle Distance": 0.4201405799159374,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 0.017995643823263824,
+            "CBF Violation Steps": 0.017986215949450577,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.5131665361043798,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.4981664071164128,
+            "Path Length": 0.4910134696085996,
+            "Path Efficiency": 0.49121274118201824,
+            "Convergence Steps": 0.3332402741748679,
+            "Control Energy": 0.7653663245443805
+          }
+        },
+        "Smoothness": {
+          "composite": 0.6587460956258875,
+          "metrics": {
+            "Control Jerk": 0.9060773253378759,
+            "Velocity Oscillation": 0.41141486591389914
+          }
+        },
+        "Feasibility": {
+          "composite": 0.5652685742899926,
+          "metrics": {
+            "Average Conflict Level": 0.3147975494576347,
+            "Peak Conflict Level": 0.43118306421789165,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.3985539423879143,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.2599453181577681,
+            "Active QP Constraints": 0.7643193382837992,
+            "Near-Infeasibility Rate": 0.3533493818149325
+          }
+        },
+        "Computation": {
+          "composite": 0.5377977980452489,
+          "metrics": {
+            "Average QP Solve Time": 0.5100805145176824,
+            "Max QP Solve Time": 0.5655150815728152
+          }
+        }
+      }
+    },
+    "FixedRelaxation": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 1,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.8347267511416372,
+          "metrics": {
+            "Min Obstacle Distance": 0.5083605068498233,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.49888443028321655,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.4964700658376481,
+            "Path Length": 0.4996144222656575,
+            "Path Efficiency": 0.4994835751605801,
+            "Convergence Steps": 0.498682479992731,
+            "Control Energy": 0.4990560384426829
+          }
+        },
+        "Smoothness": {
+          "composite": 0.5001209890973211,
+          "metrics": {
+            "Control Jerk": 0.4988925046255768,
+            "Velocity Oscillation": 0.5013494735690652
+          }
+        },
+        "Feasibility": {
+          "composite": 0.6068748265747698,
+          "metrics": {
+            "Average Conflict Level": 0.49866504277688706,
+            "Peak Conflict Level": 0.5004260385115504,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.36013716163422954,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.4981873905254384,
+            "Active QP Constraints": 0.49624684033103106,
+            "Near-Infeasibility Rate": 0.5013361388190217
+          }
+        },
+        "Computation": {
+          "composite": 0.5484273916998632,
+          "metrics": {
+            "Average QP Solve Time": 0.5093200905089594,
+            "Max QP Solve Time": 0.587534692890767
+          }
+        }
+      }
+    },
+    "NoSmoothness": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 3,
+      "is_pareto_optimal": true,
+      "categories": {
+        "Safety": {
+          "composite": 0.8333811688812546,
+          "metrics": {
+            "Min Obstacle Distance": 0.5002870132875282,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.4999513731957422,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.49930864556819265,
+            "Path Length": 0.500262893642578,
+            "Path Efficiency": 0.5003507661223406,
+            "Convergence Steps": 0.5,
+            "Control Energy": 0.49978593384134157
+          }
+        },
+        "Smoothness": {
+          "composite": 0.46024205217484015,
+          "metrics": {
+            "Control Jerk": 0.41600469813009194,
+            "Velocity Oscillation": 0.5044794062195884
+          }
+        },
+        "Feasibility": {
+          "composite": 0.625398670473361,
+          "metrics": {
+            "Average Conflict Level": 0.5013479558161156,
+            "Peak Conflict Level": 0.500824809538304,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.5006412558420618,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.502065903137401,
+            "Active QP Constraints": 0.4983094394530057,
+            "Near-Infeasibility Rate": 0.5
+          }
+        },
+        "Computation": {
+          "composite": 0.8443487017248339,
+          "metrics": {
+            "Average QP Solve Time": 0.6894289051634613,
+            "Max QP Solve Time": 0.9992684982862066
+          }
+        }
+      }
+    },
+    "HighRelaxation": {
+      "safety_violated": false,
+      "safety_violation_detail": "",
+      "pareto_rank": 6,
+      "is_pareto_optimal": false,
+      "categories": {
+        "Safety": {
+          "composite": 0.8246221263016323,
+          "metrics": {
+            "Min Obstacle Distance": 0.4477327578097942,
+            "Collision Count": 1.0,
+            "Collision Rate": 1.0,
+            "CBF Violation Magnitude": 1.0,
+            "CBF Violation Steps": 1.0,
+            "Relaxed Bound Satisfied": 0.5
+          }
+        },
+        "Efficiency": {
+          "composite": 0.5020320977087046,
+          "metrics": {
+            "Goal Reached": 0.5,
+            "Final Distance to Goal": 0.4919693803704057,
+            "Path Length": 0.5028594887851483,
+            "Path Efficiency": 0.5024755326608076,
+            "Convergence Steps": 0.5106650487883522,
+            "Control Energy": 0.504223135647514
+          }
+        },
+        "Smoothness": {
+          "composite": 0.4990482203598784,
+          "metrics": {
+            "Control Jerk": 0.49627237725450585,
+            "Velocity Oscillation": 0.501824063465251
+          }
+        },
+        "Feasibility": {
+          "composite": 0.580506685286665,
+          "metrics": {
+            "Average Conflict Level": 0.501613234671701,
+            "Peak Conflict Level": 0.49834148794153277,
+            "High-Conflict Fraction": 1.0,
+            "Avg Bounded Relaxation": 0.11956847177572633,
+            "Adaptive Penalty lambda(c)": 1.0,
+            "Constraint Violation Magnitude": 0.5022596418210091,
+            "Active QP Constraints": 0.5135111043188928,
+            "Near-Infeasibility Rate": 0.5087595417644581
+          }
+        },
+        "Computation": {
+          "composite": 0.5413123597814232,
+          "metrics": {
+            "Average QP Solve Time": 0.5096333156840429,
+            "Max QP Solve Time": 0.5729914038788035
+          }
+        }
+      }
+    }
+  },
+  "impacts": {
+    "NoConflictAware": {
+      "component_removed": "Conflict-Aware Modulation",
+      "safety_impact": "significant",
+      "efficiency_impact": "minimal",
+      "smoothness_impact": "minimal",
+      "key_finding": "Removing Conflict-Aware Modulation significantly degrades safety margins without causing hard violations, indicating it provides an important safety buffer.",
+      "degradation_summary": {
+        "Safety": [
+          "Min Obstacle Distance: 0.271 -> 0.261 (-3.5%)"
+        ],
+        "Feasibility": [
+          "Avg Bounded Relaxation: 0.171 -> 0.400 (+133.6%)"
+        ]
+      }
+    },
+    "NoRelaxation": {
+      "component_removed": "Bounded Relaxation",
+      "safety_impact": "none",
+      "efficiency_impact": "minimal",
+      "smoothness_impact": "minimal",
+      "key_finding": "Removing Bounded Relaxation shows limited degradation, suggesting it provides marginal benefit under the tested conditions.",
+      "degradation_summary": {
+        "Feasibility": [
+          "Active QP Constraints: 0.777 -> 0.788 (+1.4%)"
+        ],
+        "Computation": [
+          "Max QP Solve Time: 0.013 -> 0.013 (+1.1%)"
+        ]
+      }
+    },
+    "NoCirculation": {
+      "component_removed": "Circulation Bias",
+      "safety_impact": "significant",
+      "efficiency_impact": "moderate",
+      "smoothness_impact": "moderate",
+      "key_finding": "Removing Circulation Bias significantly degrades safety margins without causing hard violations, indicating it provides an important safety buffer.",
+      "degradation_summary": {
+        "Safety": [
+          "Min Obstacle Distance: 0.271 -> 0.249 (-8.1%)",
+          "CBF Violation Magnitude: 0.000 -> 0.007 (+748999.6%)",
+          "CBF Violation Steps: 0.000 -> 11.800 (+1179999900.0%)"
+        ],
+        "Efficiency": [
+          "Convergence Steps: 151.600 -> 183.400 (+21.0%)"
+        ],
+        "Smoothness": [
+          "Velocity Oscillation: 0.430 -> 0.472 (+9.8%)"
+        ],
+        "Feasibility": [
+          "Average Conflict Level: 0.517 -> 0.641 (+24.1%)",
+          "Peak Conflict Level: 1.074 -> 1.154 (+7.4%)",
+          "Avg Bounded Relaxation: 0.171 -> 0.191 (+11.5%)",
+          "Constraint Violation Magnitude: 0.406 -> 0.550 (+35.4%)",
+          "Near-Infeasibility Rate: 0.483 -> 0.569 (+17.8%)"
+        ]
+      }
+    },
+    "FixedRelaxation": {
+      "component_removed": "Adaptive Relaxation",
+      "safety_impact": "none",
+      "efficiency_impact": "minimal",
+      "smoothness_impact": "minimal",
+      "key_finding": "Removing Adaptive Relaxation shows limited degradation, suggesting it provides marginal benefit under the tested conditions.",
+      "degradation_summary": {
+        "Feasibility": [
+          "Avg Bounded Relaxation: 0.171 -> 0.200 (+16.8%)"
+        ]
+      }
+    },
+    "NoSmoothness": {
+      "component_removed": "Smoothness Penalty",
+      "safety_impact": "none",
+      "efficiency_impact": "minimal",
+      "smoothness_impact": "moderate",
+      "key_finding": "Removing Smoothness Penalty shows limited degradation, suggesting it provides marginal benefit under the tested conditions.",
+      "degradation_summary": {
+        "Smoothness": [
+          "Control Jerk: 0.071 -> 0.077 (+9.3%)"
+        ]
+      }
+    },
+    "HighRelaxation": {
+      "component_removed": "Relaxation Bound",
+      "safety_impact": "significant",
+      "efficiency_impact": "minimal",
+      "smoothness_impact": "minimal",
+      "key_finding": "Removing Relaxation Bound significantly degrades safety margins without causing hard violations, indicating it provides an important safety buffer.",
+      "degradation_summary": {
+        "Safety": [
+          "Min Obstacle Distance: 0.271 -> 0.257 (-5.2%)"
+        ],
+        "Feasibility": [
+          "Avg Bounded Relaxation: 0.171 -> 0.342 (+99.7%)"
+        ]
+      }
+    }
+  },
+  "timestamp": "2026-05-23_20-10-58"
+}

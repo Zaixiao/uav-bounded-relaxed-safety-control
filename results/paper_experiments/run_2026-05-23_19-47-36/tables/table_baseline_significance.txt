@@ -1,0 +1,51 @@
+Table S1: Statistical Significance (FullMethod vs baselines)
+================================================================================
+
+  goal_reached:
+    FullMethod mean: 1.0
+    FullMethod (Ours) vs BaselineQP: t=+inf, p=0.0000*, d=+0.000 [negligible]
+    FullMethod (Ours) vs FixedSlackQP: t=+inf, p=0.0000*, d=+0.000 [negligible]
+    FullMethod (Ours) vs FixedRelaxation: t=+nan, p=nan, d=+0.000 [negligible]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=+nan, p=nan, d=+0.000 [negligible]
+
+  collision_count:
+    FullMethod mean: 0.0
+    FullMethod (Ours) vs BaselineQP: t=+nan, p=nan, d=+0.000 [negligible]
+    FullMethod (Ours) vs FixedSlackQP: t=+nan, p=nan, d=+0.000 [negligible]
+    FullMethod (Ours) vs FixedRelaxation: t=+nan, p=nan, d=+0.000 [negligible]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=+nan, p=nan, d=+0.000 [negligible]
+
+  min_obs_distance:
+    FullMethod mean: 0.24338308406953446
+    FullMethod (Ours) vs BaselineQP: t=-0.814, p=0.4174, d=-0.163 [negligible]
+    FullMethod (Ours) vs FixedSlackQP: t=-32.539, p=0.0000*, d=-6.508 [large]
+    FullMethod (Ours) vs FixedRelaxation: t=+4.274, p=0.0000*, d=+0.855 [large]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=+3.734, p=0.0003*, d=+0.747 [medium]
+
+  path_efficiency:
+    FullMethod mean: 0.9058103161547884
+    FullMethod (Ours) vs BaselineQP: t=-10.760, p=0.0000*, d=-2.152 [large]
+    FullMethod (Ours) vs FixedSlackQP: t=+149.812, p=0.0000*, d=+29.962 [large]
+    FullMethod (Ours) vs FixedRelaxation: t=-35.176, p=0.0000*, d=-7.035 [large]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=-34.053, p=0.0000*, d=-6.811 [large]
+
+  barrier_violation:
+    FullMethod mean: 0.04288716167326992
+    FullMethod (Ours) vs BaselineQP: t=+11.474, p=0.0000*, d=+2.295 [large]
+    FullMethod (Ours) vs FixedSlackQP: t=+11.474, p=0.0000*, d=+2.295 [large]
+    FullMethod (Ours) vs FixedRelaxation: t=-10.160, p=0.0000*, d=-2.032 [large]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=-4.556, p=0.0000*, d=-0.911 [large]
+
+  heading_variance:
+    FullMethod mean: 0.007332038327277543
+    FullMethod (Ours) vs BaselineQP: t=-1.788, p=0.0769, d=-0.358 [small]
+    FullMethod (Ours) vs FixedSlackQP: t=-150.753, p=0.0000*, d=-30.151 [large]
+    FullMethod (Ours) vs FixedRelaxation: t=+0.431, p=0.6676, d=+0.086 [negligible]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=+1.124, p=0.2640, d=+0.225 [small]
+
+  avg_solve_time:
+    FullMethod mean: 0.00674855079797753
+    FullMethod (Ours) vs BaselineQP: t=+24.935, p=0.0000*, d=+4.987 [large]
+    FullMethod (Ours) vs FixedSlackQP: t=-5.649, p=0.0000*, d=-1.130 [large]
+    FullMethod (Ours) vs FixedRelaxation: t=-1.470, p=0.1447, d=-0.294 [small]
+    FullMethod (Ours) vs ConflictAwareRelaxation: t=-2.303, p=0.0234*, d=-0.461 [small]

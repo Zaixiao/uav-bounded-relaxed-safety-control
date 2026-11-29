@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Conflict-Aware Bounded-Relaxed Safety Control for UAV Navigation in Cluttered Environments"
+type: software
+authors:
+  - family-names: Peng
+    given-names: Zaixiao
+year: 2026
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Conflict-Aware Bounded-Relaxed Safety Control for UAV Navigation in Cluttered Environments"
+  authors:
+    - family-names: Peng
+      given-names: Zaixiao
+  year: 2026
+  collection-title: "2026 International Conference on Natural Language Processing, Vision and Robotics (NLPVR)"

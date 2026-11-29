@@ -1,0 +1,12 @@
+Table S2: Theorem 1 Verification ¡ª Cross-Scenario Summary
+================================================================================
+
+Theorem 1 (Relaxed Forward Invariance): h_i(t) >= -epsilon for all i, t
+
+Scenario                 Steps    Goal     epsilon    Thm1    Bound%     Worst h      Margin
+--------------------------------------------------------------------------------------------
+forced_relaxation          580     YES      0.1000     YES   100.0%     -0.0599      0.0401
+oscillation_trap           800      NO      0.1000     YES   100.0%     -0.0711      0.0289
+tight_slalom               490     YES      0.1000     YES   100.0%     -0.0609      0.0391
+dense_clutter              189     YES      0.1000     YES   100.0%      0.0601      0.1601
+

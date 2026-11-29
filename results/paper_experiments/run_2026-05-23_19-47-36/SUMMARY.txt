@@ -1,0 +1,57 @@
+======================================================================
+  PAPER EXPERIMENT SUMMARY
+======================================================================
+  Run: run_2026-05-23_19-47-36
+
+  Part A: 5 methods compared on forced_relaxation. FullMethod success=1.0
+  Part B: Theorem 1 verified on 4 scenarios. Holds in 4/4
+  Part C: delta_max sensitivity sweep complete (15 values)
+  Part D: Cross-scenario evaluation complete (4 scenarios x 5 methods)
+
+  Output Structure:
+    results_2026-05-23/paper_experiments\run_2026-05-23_19-47-36/
+      figures/
+        fig_baseline_comparison.pdf
+        fig_baseline_violins.pdf
+        fig_cross_scenario_heatmap.pdf
+        fig_thm1_dashboard_dense_clutter.pdf
+        fig_thm1_dashboard_forced_relaxation.pdf
+        fig_thm1_dashboard_oscillation_trap.pdf
+        fig_thm1_dashboard_tight_slalom.pdf
+        fig_thm1_delta_vs_conflict_dense_clutter.pdf
+        fig_thm1_delta_vs_conflict_forced_relaxation.pdf
+        fig_thm1_delta_vs_conflict_oscillation_trap.pdf
+        fig_thm1_delta_vs_conflict_tight_slalom.pdf
+        fig_thm1_h_vs_epsilon_dense_clutter.pdf
+        fig_thm1_h_vs_epsilon_forced_relaxation.pdf
+        fig_thm1_h_vs_epsilon_oscillation_trap.pdf
+        fig_thm1_h_vs_epsilon_tight_slalom.pdf
+        fig_thm1_psi1_dense_clutter.pdf
+        fig_thm1_psi1_forced_relaxation.pdf
+        fig_thm1_psi1_oscillation_trap.pdf
+        fig_thm1_psi1_tight_slalom.pdf
+        fig_thm2_delta_max_sensitivity.pdf
+      tables/
+        table_baseline_comparison.txt
+        table_baseline_significance.txt
+        table_cross_scenario.txt
+        table_theorem1_summary.txt
+        table_thm2_sensitivity.txt
+      data/
+        baseline_comparison.csv
+        baseline_comparison.json
+        cross_scenario.csv
+        cross_scenario.json
+        theorem1_dense_clutter.csv
+        theorem1_dense_clutter.json
+        theorem1_forced_relaxation.csv
+        theorem1_forced_relaxation.json
+        theorem1_oscillation_trap.csv
+        theorem1_oscillation_trap.json
+        theorem1_summary.json
+        theorem1_tight_slalom.csv
+        theorem1_tight_slalom.json
+        thm2_sensitivity.csv
+        thm2_sensitivity.json
+
+======================================================================

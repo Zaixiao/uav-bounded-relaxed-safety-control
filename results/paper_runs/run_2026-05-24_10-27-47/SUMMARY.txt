@@ -1,0 +1,18 @@
+======================================================================
+  PAPER EXPERIMENT SUMMARY
+======================================================================
+  Run: run_2026-05-24_10-27-47
+
+  Part D: Cross-scenario evaluation complete (4 scenarios x 4 methods)
+
+  Output Structure:
+    .\paper_results\run_2026-05-24_10-27-47/
+      figures/
+        fig_cross_scenario_heatmap.pdf
+      tables/
+        table_cross_scenario.txt
+      data/
+        cross_scenario.csv
+        cross_scenario.json
+
+======================================================================

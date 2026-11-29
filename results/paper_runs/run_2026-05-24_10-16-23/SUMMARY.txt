@@ -1,0 +1,20 @@
+======================================================================
+  PAPER EXPERIMENT SUMMARY
+======================================================================
+  Run: run_2026-05-24_10-16-23
+
+  Part A: 4 methods compared on forced_relaxation. FullMethod success=1.0
+
+  Output Structure:
+    .\paper_results\run_2026-05-24_10-16-23/
+      figures/
+        fig_baseline_comparison.pdf
+        fig_baseline_violins.pdf
+      tables/
+        table_baseline_comparison.txt
+        table_baseline_significance.txt
+      data/
+        baseline_comparison.csv
+        baseline_comparison.json
+
+======================================================================

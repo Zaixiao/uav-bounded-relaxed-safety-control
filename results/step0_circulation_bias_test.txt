@@ -1,0 +1,43 @@
+.\controllers\adaptive_qp_3d.py:291: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.OSQP)
+======================================================================
+  STEP 0: Circulation Bias Test
+======================================================================
+
+  Phase 1: Find minimum viable y_spacing...
+     y_spacing    goal     final_x    collisions
+  ------------------------------------------------
+          1.50     YES       7.702             0
+          1.20     YES       7.701             0
+          1.00     YES       7.701             0
+          0.90     YES       7.701             0
+          0.85     YES       7.704             0
+          0.80     YES       7.704             0
+          0.75      NO       1.388             0
+
+  Phase 2: Full trajectory analysis with circulation bias check...
+
+  y_spacing = 1.50:
+    Goal: True, Steps: 131
+    Final x: 7.702, max|y|: 0.0002, max|z|: 0.0000
+    Decisions: [] (n=0)
+
+  y_spacing = 1.20:
+    Goal: True, Steps: 153
+    Final x: 7.701, max|y|: 0.0002, max|z|: 0.0000
+    Decisions: [] (n=0)
+
+  y_spacing = 1.00:
+    Goal: True, Steps: 183
+    Final x: 7.701, max|y|: 0.0002, max|z|: 0.0000
+    Decisions: [] (n=0)
+
+  y_spacing = 0.90:
+    Goal: True, Steps: 212
+    Final x: 7.701, max|y|: 0.0002, max|z|: 0.0000
+    Decisions: [] (n=0)
+
+  y_spacing = 0.85:
+    Goal: True, Steps: 237
+    Final x: 7.704, max|y|: 0.0002, max|z|: 0.0000
+    Decisions: [] (n=0)

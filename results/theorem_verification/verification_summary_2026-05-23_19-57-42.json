@@ -1,0 +1,19 @@
+{
+  "head_on_collision": {
+    "method": "AdaptiveQP",
+    "total_steps": 282,
+    "epsilon": 0.1,
+    "delta_max": 0.4,
+    "alpha1": 2.0,
+    "alpha2": 2.0,
+    "bound_satisfied_frac": 1.0,
+    "bound_violated_steps": 0,
+    "h_min_worst": -0.05522675939884025,
+    "h_min_mean": 0.3040499839439774,
+    "margin_to_bound": 0.04477324060115975,
+    "theorem_1_holds": true,
+    "conflict_mean": 0.6477036281432066,
+    "conflict_max": 1.2747625525980566,
+    "delta_mean": 0.2154933544021307,
+    "delta_max_observed": 0.2873088686104955,
+    "goal_reached": 

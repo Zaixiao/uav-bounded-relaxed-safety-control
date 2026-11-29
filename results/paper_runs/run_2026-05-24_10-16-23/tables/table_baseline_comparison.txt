@@ -1,0 +1,21 @@
+Table 1: Baseline Comparison ¡ª Monte Carlo (50 trials)
+================================================================================
+
+Metric                       BaselineQP            ConstantRelaxation    ConflictAwareRelaxationFullMethod (Ours)     
+--------------------------------------------------------------------------------------------------------------------
+Success Rate [%]              0.000 +/- 0.000    1.000 +/- 0.000    1.000 +/- 0.000    1.000 +/- 0.000   
+Avg Collisions                0.000 +/- 0.000    0.000 +/- 0.000    0.000 +/- 0.000    0.000 +/- 0.000   
+Min Obstacle Dist [m]         0.250 +/- 0.000    0.209 +/- 0.001    0.213 +/- 0.000    0.243 +/- 0.057   
+Runtime CBF Violation         0.000 +/- 0.000    0.081 +/- 0.002    0.060 +/- 0.000    0.043 +/- 0.026   
+Path Eff. (converged)                         N/A    0.979 +/- 0.007    0.975 +/- 0.006    0.906 +/- 0.013   
+Steps to Goal (converged)                     N/A   227.980 +/- 6.225   284.160 +/- 8.672   247.360 +/- 52.624   
+
+Significance markers: * p<0.05, ** p<0.01, *** p<0.001
+(FullMethod (Ours) compared against each baseline)
+
+  significance               p=0.0000*** d=+0.00  p=nanns d=+0.00  p=nanns d=+0.00            (proposed)  
+  significance               p=nanns d=+0.00  p=nanns d=+0.00  p=nanns d=+0.00            (proposed)  
+  significance               p=0.4174ns d=-0.16  p=0.0000*** d=+0.85  p=0.0003*** d=+0.75            (proposed)  
+  significance               p=0.0000*** d=+2.29  p=0.0000*** d=-2.03  p=0.0000*** d=-0.91            (proposed)  
+  significance               p=nanns d=+nan  p=0.0000*** d=-7.04  p=0.0000*** d=-6.81            (proposed)  
+  significance               p=nanns d=+nan  p=0.0112* d=+0.52  p=0.0000*** d=-0.98            (proposed)  

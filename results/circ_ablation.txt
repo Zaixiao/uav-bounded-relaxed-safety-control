@@ -1,0 +1,37 @@
+.\controllers\adaptive_qp_3d.py:291: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=cp.OSQP)
+site-packages\scipy\stats\_axis_nan_policy.py:592: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, **kwds)
+
+  [ConflictAwareRelaxation] 50 trials...
+    95s | goal_reached: 1.0000 +/- 0.0000
+    95s | path_efficiency: 0.9751 +/- 0.0063
+    95s | heading_variance: 0.0054 +/- 0.0077
+    95s | barrier_violation: 0.0599 +/- 0.0001
+    95s | min_obs_distance: 0.2130 +/- 0.0003
+
+  [FullMethod (Ours)] 50 trials...
+    83s | goal_reached: 1.0000 +/- 0.0000
+    83s | path_efficiency: 0.9058 +/- 0.0129
+    83s | heading_variance: 0.0073 +/- 0.0093
+    83s | barrier_violation: 0.0429 +/- 0.0264
+    83s | min_obs_distance: 0.2434 +/- 0.0575
+
+======================================================================
+  ConflictAwareRelaxation vs FullMethod (Ours)
+  n = 50 trials each
+======================================================================
+
+  Metric                                  CAR         FullMethod      p-value    Cohen d    Sig
+  ------------------------ ------------------ ------------------ ------------ ---------- ------
+  goal_reached               1.0000+/-0.0000    1.0000+/-0.0000          nan     +0.000      ns
+  path_efficiency            0.9751+/-0.0063    0.9058+/-0.0129       0.0000     -6.811     ***
+  heading_variance           0.0054+/-0.0077    0.0073+/-0.0093       0.2640     +0.225      ns
+  barrier_violation          0.0599+/-0.0001    0.0429+/-0.0264       0.0000     -0.911     ***
+  min_obs_distance           0.2130+/-0.0003    0.2434+/-0.0575       0.0005     +0.747     ***
+
+  Path Efficiency  per-trial ranges:
+    CAR:  [0.9614, 0.9928]
+    FM:   [0.8833, 0.9317]
+
+  Path efficiency > 1.0 count: 0 / 100 (FIX VERIFIED)

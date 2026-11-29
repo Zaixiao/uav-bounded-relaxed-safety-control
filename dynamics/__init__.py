@@ -1,0 +1,1 @@
+from dynamics.double_integrator_3d import DoubleIntegrator3D
